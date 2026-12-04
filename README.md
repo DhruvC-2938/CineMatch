@@ -16,6 +16,10 @@ The platform provides three recommendation approaches:
 2. **Content-Based Filtering (TF-IDF)** — Find movies with similar genres, descriptions, taglines, and keywords.
 3. **Bayesian Weighted Ratings** — Discover highly rated movies while considering the number of audience votes.
 
+## 🚀 Live Demo
+
+Explore CineMatch: https://cinematch-29308.streamlit.app/
+
 ## ✨ Features
 
 - 🎭 **Explore by Genre:** Browse movies by selecting one or multiple genres.
